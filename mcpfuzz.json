@@ -1,0 +1,11 @@
+{
+  "mode": "mcp",
+  "target": "python server.py",
+  "allow_mutating": false,
+  "max_cases": 60,
+  "timeout": 10,
+  "fail_on": "medium",
+  "tool": [],
+  "exclude": [],
+  "examples": null
+}
