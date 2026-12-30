@@ -1,6 +1,6 @@
 {
   "mode": "mcp",
-  "target": "python server.py",
+  "target": "uv run python server.py",
   "allow_mutating": false,
   "max_cases": 60,
   "timeout": 10,

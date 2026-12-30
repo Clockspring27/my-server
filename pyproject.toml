@@ -7,7 +7,9 @@ authors = [
     { name = "ClockSpring27", email = "harshilaron27@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "mcp>=2.4.1",
+]
 
 [project.scripts]
 my-server = "my_server:main"
@@ -15,3 +17,11 @@ my-server = "my_server:main"
 [build-system]
 requires = ["uv_build>=0.12.21,<0.13.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "mcpfuzz",
+]
+
+[tool.uv.sources]
+mcpfuzz = { git = "https://github.com/Clockspring27/mcpfuzz", rev = "v0" }
